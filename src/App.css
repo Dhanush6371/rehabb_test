@@ -1,0 +1,78 @@
+/* Global mobile overflow prevention */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100vw;
+    margin: 0;
+    padding: 0;
+}
+
+.App {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Remove default margins and ensure seamless sections */
+section {
+    margin: 0;
+    width: 100%;
+}
+
+/* Ensure LazySection doesn't add extra spacing */
+.lazy-section {
+    margin: 0;
+    width: 100%;
+}
+
+/* Mobile-specific overflow fixes */
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden !important;
+        position: relative;
+    }
+
+    .team-carousel,
+    .testimonials-carousel {
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden !important;
+        overflow-y: visible;
+    }
+
+    .team-card,
+    .testimonial-card {
+        flex-shrink: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Ensure images don't cause horizontal scroll */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Fix for any grid or flex containers */
+    .services-grid,
+    .benefits-grid,
+    .carousel-track {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-card {
+        min-width: calc(100vw - 40px);
+        max-width: calc(100vw - 40px);
+    }
+
+    .testimonial-card {
+        min-width: calc(100vw - 40px);
+        max-width: calc(100vw - 40px);
+    }
+}

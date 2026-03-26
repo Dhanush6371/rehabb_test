@@ -1,0 +1,158 @@
+/* Font loaded via preload in HTML for better performance */
+
+:root {
+    /* Primary Brand Colors - Blue (#103F5F) */
+    --color-primary: #103F5F;
+    --color-primary-light: #1a5f8a;
+    --color-primary-dark: #0d3249;
+    --color-primary-darker: #0a2738;
+
+    /* Secondary Colors */
+    --color-secondary: #103F5F;
+    --color-secondary-dark: #2d3e50;
+    --color-secondary-darker: #103F5F;
+
+    /* Accent Colors - Vibrant Green */
+    --color-accent-green: #CAFF8D;
+    --color-accent-green-light: #d9ffaa;
+    --color-accent-green-dark: #b3e670;
+    --color-accent-green-darker: #9dd354;
+    --color-accent-green-darkest: #7ab83f;
+
+    --color-accent-pink: #e91e63;
+    --color-accent-pink-light: #f48fb1;
+
+    /* Text Colors - Updated with Grey */
+    --color-text-primary: #103F5F;
+    --color-text-secondary: #545454;
+    --color-text-dark: #1f2937;
+    --color-text-medium: #545454;
+    --color-text-light: #545454;
+    --color-text-lighter: #6b7280;
+    --color-text-muted: #999;
+
+    /* Background Colors - Night Forest, White, and Grey */
+    --color-bg-primary: #FEFAF6;
+    --color-bg-secondary: #FFFFFF;
+    --color-bg-tertiary: #fafafa;
+    --color-bg-gray: #f3f4f6;
+    --color-bg-gray-light: #f9fafb;
+    --color-bg-gray-lighter: #f8f9fa;
+    --color-bg-green-light: #f0fdf4;
+    --color-bg-teal-light: #f0f9f8;
+    --color-bg-teal-lighter: #e0f2f1;
+    --color-bg-pink-light: #fce4ec;
+    --color-bg-pink-lighter: #f8bbd0;
+    --color-bg-green-tint: #d1f4e8;
+    --color-bg-green-border: #d1fae5;
+    --color-bg-neutral: #e5e7eb;
+
+    /* Border Colors */
+    --color-border-light: #e0e0e0;
+    --color-border-gray: #e5e7eb;
+
+    /* Gradient Colors - Updated with Blue and Vibrant Green */
+    --gradient-primary: linear-gradient(135deg, #103F5F 0%, #1a5f8a 100%);
+    --gradient-primary-reverse: linear-gradient(135deg, #1a5f8a 0%, #103F5F 100%);
+    --gradient-teal-light: linear-gradient(135deg, #f0f9f8 0%, #e0f2f1 100%);
+    --gradient-pink: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+    --gradient-pink-hover: linear-gradient(135deg, #f8bbd0 0%, #f48fb1 100%);
+    --gradient-green: linear-gradient(to right, #CAFF8D, #b3e670);
+    --gradient-card: linear-gradient(135deg, #f5f5f5 0%, #e8f5f4 100%);
+
+    /* Shadow Colors (RGBA) - Updated with Blue and Vibrant Green */
+    --shadow-primary: rgba(16, 63, 95, 0.1);
+    --shadow-primary-md: rgba(16, 63, 95, 0.2);
+    --shadow-primary-lg: rgba(16, 63, 95, 0.3);
+    --shadow-primary-xl: rgba(16, 63, 95, 0.35);
+    --shadow-black-sm: rgba(0, 0, 0, 0.08);
+    --shadow-black-md: rgba(0, 0, 0, 0.12);
+    --shadow-green: rgba(202, 255, 141, 0.3);
+    --shadow-green-md: rgba(202, 255, 141, 0.4);
+    --shadow-green-lg: rgba(202, 255, 141, 0.18);
+    --shadow-pink: rgba(233, 30, 99, 0.1);
+    --shadow-pink-md: rgba(233, 30, 99, 0.2);
+    --shadow-secondary: rgba(16, 63, 95, 0.2);
+    --shadow-secondary-md: rgba(16, 63, 95, 0.3);
+
+    /* Overlay Colors (RGBA) - Updated with Blue */
+    --overlay-white-light: rgba(255, 255, 255, 0.1);
+    --overlay-white-medium: rgba(255, 255, 255, 0.12);
+    --overlay-white-border: rgba(255, 255, 255, 0.2);
+    --overlay-white-border-strong: rgba(255, 255, 255, 0.7);
+    --overlay-white-border-stronger: rgba(255, 255, 255, 0.9);
+    --overlay-white-gradient: rgba(255, 255, 255, 0.9);
+    --overlay-white-text: rgba(255, 255, 255, 0.85);
+    --overlay-white-text-medium: rgba(255, 255, 255, 0.8);
+    --overlay-white-bg: rgba(255, 255, 255, 0.15);
+    --overlay-white-bg-border: rgba(255, 255, 255, 0.3);
+    --overlay-primary-light: rgba(16, 63, 95, 0.05);
+    --overlay-primary-medium: rgba(16, 63, 95, 0.06);
+    --overlay-primary-strong: rgba(16, 63, 95, 0.08);
+    --overlay-primary-border: rgba(16, 63, 95, 0.1);
+    --overlay-primary-border-strong: rgba(16, 63, 95, 0.15);
+    --overlay-pink-border: rgba(233, 30, 99, 0.1);
+    --overlay-white-strong: rgba(255, 255, 255, 0.08);
+    --overlay-black-overlay: rgba(0, 0, 0, 0.75);
+    --overlay-black-backdrop: rgba(0, 0, 0, 0.6);
+
+    /* Special Colors - Vibrant Green Highlight */
+    --color-highlight-green: #CAFF8D;
+
+    /* Status Message Colors */
+    --color-success-bg: #d4edda;
+    --color-success-text: #155724;
+    --color-success-border: #c3e6cb;
+    --color-error-bg: #f8d7da;
+    --color-error-text: #721c24;
+    --color-error-border: #f5c6cb;
+    --color-warning-bg: #fff3cd;
+    --color-warning-text: #856404;
+    --color-warning-border: #ffc107;
+
+    /* UI Colors */
+    --color-star: #fbbf24;
+    --color-star-orange: #ffa500;
+    --color-text-light-blue: #c5d4e3;
+    --color-text-light-green: #7fb89a;
+    --color-text-light-white: #e8f0f8;
+    --color-text-muted-blue: #9fb3c8;
+    --color-dark-bg: #2d2d2d;
+    --color-badge-orange: #ff7a59;
+    --color-text-dark-gray: #2d3748;
+    --color-text-darker: #1a202c;
+
+    /* Tag Colors */
+    --color-tag-yellow-bg: #fef3c7;
+    --color-tag-yellow-text: #92400e;
+    --color-tag-pink-bg: #fce7f3;
+    --color-tag-pink-text: #9f1239;
+    --color-tag-blue-bg: #dbeafe;
+    --color-tag-blue-text: #1e40af;
+
+    /* Placeholder Colors */
+    --color-placeholder: #bbb;
+    --color-text-beige: #e8d5c4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-secondary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    -ms-interpolation-mode: bicubic;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}

@@ -1,0 +1,1309 @@
+/* Global mobile overflow fix */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100vw;
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E6EBF2 0%, #F1F4F8 50%, #E9F1FB 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 0px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 100vw;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(ellipse at 15% 25%, rgba(233, 241, 251, 0.6) 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 35%, rgba(241, 244, 248, 0.5) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 75%, rgba(230, 235, 242, 0.4) 0%, transparent 55%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 180px;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23ffffff' fill-opacity='0.4' d='M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,112C1248,107,1344,117,1392,122.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E") no-repeat bottom center,
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23F8FAFC' fill-opacity='0.6' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E") no-repeat bottom center;
+    background-size: cover;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+/* Bubble Background Animation */
+.bubble-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.bubble {
+    position: absolute;
+    bottom: -100px;
+    background: linear-gradient(135deg, rgba(230, 235, 242, 0.12) 0%, rgba(241, 244, 248, 0.08) 100%);
+    border-radius: 50%;
+    opacity: 0.4;
+    animation: rise 20s infinite ease-in-out;
+}
+
+.bubble:nth-child(1) {
+    width: 80px;
+    height: 80px;
+    left: 10%;
+    animation-duration: 12s;
+    animation-delay: 0s;
+}
+
+.bubble:nth-child(2) {
+    width: 60px;
+    height: 60px;
+    left: 20%;
+    animation-duration: 14s;
+    animation-delay: 2s;
+}
+
+.bubble:nth-child(3) {
+    width: 100px;
+    height: 100px;
+    left: 35%;
+    animation-duration: 16s;
+    animation-delay: 4s;
+}
+
+.bubble:nth-child(4) {
+    width: 70px;
+    height: 70px;
+    left: 50%;
+    animation-duration: 13s;
+    animation-delay: 0s;
+}
+
+.bubble:nth-child(5) {
+    width: 90px;
+    height: 90px;
+    left: 65%;
+    animation-duration: 15s;
+    animation-delay: 3s;
+}
+
+.bubble:nth-child(6) {
+    width: 50px;
+    height: 50px;
+    left: 75%;
+    animation-duration: 11s;
+    animation-delay: 1s;
+}
+
+.bubble:nth-child(7) {
+    width: 110px;
+    height: 110px;
+    left: 85%;
+    animation-duration: 17s;
+    animation-delay: 5s;
+}
+
+.bubble:nth-child(8) {
+    width: 65px;
+    height: 65px;
+    left: 5%;
+    animation-duration: 14s;
+    animation-delay: 6s;
+}
+
+.bubble:nth-child(9) {
+    width: 85px;
+    height: 85px;
+    left: 45%;
+    animation-duration: 13s;
+    animation-delay: 2s;
+}
+
+.bubble:nth-child(10) {
+    width: 75px;
+    height: 75px;
+    left: 90%;
+    animation-duration: 16s;
+    animation-delay: 4s;
+}
+
+.bubble:nth-child(11) {
+    width: 55px;
+    height: 55px;
+    left: 15%;
+    animation-duration: 18s;
+    animation-delay: 7s;
+}
+
+.bubble:nth-child(12) {
+    width: 95px;
+    height: 95px;
+    left: 25%;
+    animation-duration: 12s;
+    animation-delay: 1s;
+}
+
+.bubble:nth-child(13) {
+    width: 40px;
+    height: 40px;
+    left: 40%;
+    animation-duration: 15s;
+    animation-delay: 8s;
+}
+
+.bubble:nth-child(14) {
+    width: 120px;
+    height: 120px;
+    left: 55%;
+    animation-duration: 19s;
+    animation-delay: 3s;
+}
+
+.bubble:nth-child(15) {
+    width: 70px;
+    height: 70px;
+    left: 70%;
+    animation-duration: 14s;
+    animation-delay: 9s;
+}
+
+.bubble:nth-child(16) {
+    width: 45px;
+    height: 45px;
+    left: 80%;
+    animation-duration: 13s;
+    animation-delay: 2s;
+}
+
+.bubble:nth-child(17) {
+    width: 85px;
+    height: 85px;
+    left: 95%;
+    animation-duration: 16s;
+    animation-delay: 6s;
+}
+
+.bubble:nth-child(18) {
+    width: 60px;
+    height: 60px;
+    left: 8%;
+    animation-duration: 17s;
+    animation-delay: 10s;
+}
+
+.bubble:nth-child(19) {
+    width: 105px;
+    height: 105px;
+    left: 30%;
+    animation-duration: 15s;
+    animation-delay: 4s;
+}
+
+.bubble:nth-child(20) {
+    width: 65px;
+    height: 65px;
+    left: 60%;
+    animation-duration: 18s;
+    animation-delay: 7s;
+}
+
+@keyframes rise {
+    0% {
+        bottom: -100px;
+        transform: translateX(0) scale(1);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: translateX(50px) scale(1.05);
+    }
+
+    85% {
+        opacity: 0.2;
+    }
+
+    100% {
+        bottom: 110vh;
+        transform: translateX(-30px) scale(0.9);
+        opacity: 0;
+    }
+}
+
+.hero-container {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px 60px;
+    position: relative;
+    margin-top: -150px;
+    z-index: 1;
+}
+
+.hero-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Left Side */
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-heading {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 20px 0;
+    text-align: center;
+    letter-spacing: -0.5px;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.2;
+}
+
+/* Body Diagram */
+.body-diagram-wrapper {
+    position: relative;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.body-diagram-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: -40px;
+    left: -20px;
+    right: -20px;
+    height: 80px;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23F1F4F8' fill-opacity='0.5' d='M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,112C1248,107,1344,117,1392,122.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E") no-repeat bottom center,
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23E9F1FB' fill-opacity='0.4' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E") no-repeat bottom center;
+    background-size: cover;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.body-diagram-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Pain Indicators */
+.body-part {
+    position: absolute;
+    z-index: 10;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    tap-highlight-color: transparent;
+    touch-action: manipulation;
+    /* Pad the tap area to 44px without moving the dot */
+    padding: 13px;
+    margin: -13px;
+}
+
+.pain-indicator {
+    width: 18px;
+    height: 18px;
+    background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+    border: 3px solid rgba(255, 255, 255, 0.95);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(255, 149, 0, 0.5);
+    -webkit-tap-highlight-color: transparent;
+    tap-highlight-color: transparent;
+    outline: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    touch-action: manipulation;
+    pointer-events: none;
+}
+
+.pain-indicator:hover {
+    transform: scale(1.3);
+    box-shadow: 0 6px 20px rgba(255, 107, 0, 0.7);
+}
+
+.pain-indicator:focus {
+    outline: none;
+}
+
+.pain-indicator:active {
+    outline: none;
+}
+
+.pain-indicator.active {
+    animation: pulse 2s infinite;
+    background: linear-gradient(135deg, #ff6b00 0%, #ff4500 100%);
+    transform: scale(1.25);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 149, 0, 0.8);
+    }
+
+    50% {
+        box-shadow: 0 0 0 15px rgba(255, 149, 0, 0);
+    }
+}
+
+/* Pain point positions - Front view (Left figure) */
+/* Anatomically accurate positioning based on body proportions */
+.body-part.head-front {
+    top: 18%;
+    left: 21.85%;
+}
+
+.body-part.shoulder-left-front {
+    top: 22%;
+    left: 13.5%;
+}
+
+.body-part.shoulder-right-front {
+    top: 22%;
+    left: 30%;
+}
+
+.body-part.elbow-left-front {
+    top: 35%;
+    left: 11%;
+}
+
+.body-part.elbow-right-front {
+    top: 35%;
+    left: 33%;
+}
+
+.body-part.wrist-left-front {
+    top: 46%;
+    left: 5%;
+}
+
+.body-part.wrist-right-front {
+    top: 46%;
+    left: 39%;
+}
+
+
+
+
+
+.body-part.knee-left-front {
+    top: 63%;
+    left: 18%;
+}
+
+.body-part.knee-right-front {
+    top: 63%;
+    left: 26.5%;
+}
+
+.body-part.ankle-left-front {
+    top: 84%;
+    left: 18.5%;
+}
+
+.body-part.ankle-right-front {
+    top: 84%;
+    left: 27%;
+}
+
+/* Pain point positions - Back view (Right figure) */
+/* Anatomically accurate positioning - mirrored from front view */
+.body-part.head-back {
+    top: 18%;
+    right: 22.5%;
+}
+
+.body-part.shoulder-left-back {
+    top: 22%;
+    right: 30%;
+}
+
+.body-part.shoulder-right-back {
+    top: 22%;
+    right: 13.5%;
+}
+
+.body-part.lower-back-back {
+    top: 40%;
+    right: 22.5%;
+}
+
+.body-part.hip-left-back {
+    top: 48%;
+    right: 27%;
+}
+
+.body-part.hip-right-back {
+    top: 48%;
+    right: 17%;
+}
+
+.body-part.elbow-left-back {
+    top: 35%;
+    right: 33%;
+}
+
+.body-part.elbow-right-back {
+    top: 35%;
+    right: 11%;
+}
+
+.body-part.knee-left-back {
+    top: 63%;
+    right: 26.5%;
+}
+
+.body-part.knee-right-back {
+    top: 63%;
+    right: 18%;
+}
+
+.body-part.ankle-left-back {
+    top: 84%;
+    right: 25%;
+}
+
+.body-part.ankle-right-back {
+    top: 84%;
+    right: 18.5%;
+}
+
+/* Health Section */
+.health-section {
+    text-align: left;
+    padding: 0;
+}
+
+.health-section h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-text-dark-gray);
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+    line-height: 1.4;
+}
+
+.health-tags {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.health-tag {
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.health-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.tag-yellow {
+    background: var(--color-tag-yellow-bg);
+    color: var(--color-tag-yellow-text);
+}
+
+.tag-pink {
+    background: var(--color-tag-pink-bg);
+    color: var(--color-tag-pink-text);
+}
+
+.tag-blue {
+    background: var(--color-tag-blue-bg);
+    color: var(--color-tag-blue-text);
+}
+
+/* Right Side */
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Pain Content Wrapper */
+.pain-content-wrapper {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    min-height: 400px;
+}
+
+.pain-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 600px;
+}
+
+.pain-text h2 {
+    font-size: 64px;
+    font-weight: 700;
+    color: var(--color-text-darker);
+    margin: 0 0 20px 0;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    animation: slideInLeft 0.5s ease-out;
+    font-family: 'Inter', sans-serif;
+}
+
+.pain-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--color-text-light);
+    margin: 0 0 24px 0;
+    font-weight: 400;
+    animation: slideInLeft 0.5s ease-out 0.1s both;
+    font-family: 'Inter', sans-serif;
+}
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.btn-book {
+    background: var(--color-secondary-darker);
+    color: #34d399;
+    padding: 18px 36px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.2);
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    animation: slideInLeft 0.5s ease-out 0.2s both;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-book:hover {
+    background: var(--color-primary-darker);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(30, 58, 95, 0.3);
+}
+
+.btn-book:active {
+    transform: translateY(0);
+}
+
+.btn-book .arrow-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.btn-book:hover .arrow-icon {
+    transform: translateX(4px);
+}
+
+/* Person Image */
+.pain-image {
+    flex: 0 0 350px;
+    height: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+    margin-left: auto;
+}
+
+.pain-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Appointment Stats */
+.appointment-stats {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 100%;
+}
+
+.stats-avatars {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.stats-avatars img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 3px solid var(--color-bg-primary);
+    margin-left: -14px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.stats-avatars img:first-child {
+    margin-left: 0;
+}
+
+.stats-avatars img:hover {
+    transform: translateY(-3px) scale(1.05);
+    z-index: 10;
+}
+
+.stats-text h4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text-darker);
+    margin: 0 0 4px 0;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+}
+
+.stats-text p {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+    margin: 0;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .hero-container {
+        padding: 0 40px;
+        margin-top: -120px;
+    }
+
+    .hero-card {
+        gap: 30px;
+    }
+
+    .pain-text h2 {
+        font-size: 48px;
+    }
+
+    .pain-image {
+        flex: 0 0 300px;
+        min-height: 350px;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero-container {
+        padding: 0 30px;
+        margin-top: -80px;
+    }
+
+    .hero-card {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-left {
+        gap: 30px;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 350px;
+    }
+
+    .pain-content-wrapper {
+        flex-direction: column-reverse;
+        text-align: center;
+        min-height: auto;
+        gap: 25px;
+    }
+
+    .pain-text {
+        padding-top: 0;
+        max-width: 100%;
+    }
+
+    .hero-heading {
+        font-size: 36px;
+    }
+
+    .pain-text h2 {
+        font-size: 40px;
+    }
+
+    .pain-image {
+        flex: 0 0 auto;
+        height: 300px;
+        min-height: auto;
+        margin: 0 auto;
+    }
+
+    .btn-book {
+        margin: 0 auto;
+    }
+
+    .appointment-stats {
+        justify-content: center;
+    }
+
+    .health-section {
+        text-align: center;
+    }
+
+    .health-tags {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0 40px;
+        min-height: auto;
+    }
+
+    .hero-container {
+        padding: 0 20px;
+        margin-top: -50px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-card {
+        gap: 30px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-left {
+        gap: 25px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 500px;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .body-diagram-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Smaller pain indicators for mobile */
+    .pain-indicator {
+        width: 12px;
+        height: 12px;
+        border: 2px solid rgba(255, 255, 255, 0.95);
+        -webkit-tap-highlight-color: transparent;
+        outline: none;
+        touch-action: manipulation;
+    }
+
+    .pain-indicator:hover {
+        transform: scale(1.2);
+    }
+
+    .pain-indicator:active {
+        transform: scale(1.3);
+        box-shadow: 0 4px 16px rgba(255, 107, 0, 0.8);
+        outline: none;
+    }
+
+    .pain-indicator.active {
+        transform: scale(1.15);
+    }
+
+    .body-part {
+        -webkit-tap-highlight-color: transparent;
+        outline: none;
+        touch-action: manipulation;
+    }
+
+    .pain-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-heading {
+        font-size: 32px;
+    }
+
+    .pain-text h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .pain-text p {
+        font-size: 15px;
+        margin-bottom: 25px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .pain-image {
+        display: none;
+    }
+
+    .pain-content-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-section {
+        text-align: center;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-section h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .health-tags {
+        justify-content: center;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .btn-book {
+        width: 100%;
+        justify-content: center;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .appointment-stats {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .stats-avatars img {
+        width: 42px;
+        height: 42px;
+        margin-left: -12px;
+    }
+
+    .stats-text {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-container {
+        margin-top: -30px;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 280px;
+    }
+
+    .pain-content-wrapper {
+        gap: 20px;
+    }
+
+    .pain-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 40px 0 30px;
+        width: 100%;
+        max-width: 100vw;
+    }
+
+    .hero-container {
+        padding: 0 15px;
+        margin-top: -20px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-card {
+        gap: 25px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-left {
+        gap: 20px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 550px;
+        width: 100%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .body-diagram-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Even smaller pain indicators for small mobile */
+    .pain-indicator {
+        width: 15px;
+        height: 15px;
+        border: 2px solid rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 8px rgba(255, 149, 0, 0.4);
+        -webkit-tap-highlight-color: transparent;
+        tap-highlight-color: transparent;
+        outline: none;
+        touch-action: manipulation;
+    }
+
+    .pain-indicator:hover {
+        transform: scale(1.3);
+        box-shadow: 0 4px 12px rgba(255, 107, 0, 0.6);
+    }
+
+    .pain-indicator:active {
+        transform: scale(1.4);
+        box-shadow: 0 4px 16px rgba(255, 107, 0, 0.9);
+        outline: none;
+    }
+
+    .pain-indicator.active {
+        transform: scale(1.2);
+    }
+
+    .body-part {
+        -webkit-tap-highlight-color: transparent;
+        tap-highlight-color: transparent;
+        outline: none;
+        touch-action: manipulation;
+    }
+
+    @keyframes pulse {
+
+        0%,
+        100% {
+            box-shadow: 0 0 0 0 rgba(255, 149, 0, 0.7);
+        }
+
+        50% {
+            box-shadow: 0 0 0 10px rgba(255, 149, 0, 0);
+        }
+    }
+
+    .pain-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-heading {
+        font-size: 28px;
+    }
+
+    .pain-text h2 {
+        font-size: 28px;
+        margin-bottom: 12px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
+    .pain-text p {
+        font-size: 14px;
+        margin-bottom: 20px;
+        line-height: 1.6;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .pain-image {
+        height: 220px;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .pain-image img {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .pain-content-wrapper {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-section h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .health-tags {
+        gap: 8px;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-tag {
+        font-size: 13px;
+        padding: 8px 16px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .btn-book {
+        font-size: 15px;
+        padding: 14px 28px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .appointment-stats {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .stats-avatars {
+        flex-shrink: 0;
+    }
+
+    .stats-avatars img {
+        width: 38px;
+        height: 38px;
+        margin-left: -10px;
+    }
+
+    .stats-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .stats-text h4 {
+        font-size: 18px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .stats-text p {
+        font-size: 13px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero-container {
+        padding: 0 12px;
+        margin-top: -15px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .body-diagram-wrapper {
+        max-width: 480px;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .body-diagram-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .pain-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-heading {
+        font-size: 24px;
+    }
+
+    .pain-text h2 {
+        font-size: 24px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
+
+    .pain-text p {
+        font-size: 13px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .pain-image {
+        height: 200px;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .pain-image img {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .health-section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-section h3 {
+        font-size: 16px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .health-tags {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .health-tag {
+        font-size: 12px;
+        padding: 7px 14px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .btn-book {
+        font-size: 14px;
+        padding: 13px 24px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .appointment-stats {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .stats-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .stats-text h4 {
+        font-size: 16px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .stats-text p {
+        font-size: 12px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}

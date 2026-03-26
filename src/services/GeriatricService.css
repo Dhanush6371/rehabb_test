@@ -1,0 +1,710 @@
+/* Back & Neck Service Page Styles */
+
+.geriatric-service {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.gs-hero {
+    background: var(--color-primary);
+    color: var(--color-bg-primary);
+    padding: 140px 20px 100px;
+    text-align: left;
+    position: relative;
+}
+
+.gs-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gs-badge {
+    display: inline-block;
+    background: var(--overlay-white-medium);
+    padding: 9px 22px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 32px;
+    backdrop-filter: blur(10px);
+    letter-spacing: 0.2px;
+    opacity: 0.95;
+}
+
+.gs-hero-title {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+.gs-hero-title .normal-text {
+    color: var(--color-bg-primary);
+}
+
+.highlight-text {
+    color: var(--color-accent-green-light);
+}
+
+.gs-hero-subtitle {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 32px;
+    opacity: 0.88;
+    font-weight: 400;
+}
+
+.gs-hero-stats {
+    display: flex;
+    justify-content: flex-start;
+    gap: 35px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.gs-stat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 0.95;
+}
+
+.gs-stat-icon {
+    color: var(--color-accent-green);
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.gs-hero-buttons {
+    display: flex;
+    justify-content: flex-start;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.gs-btn-primary {
+    background: var(--color-accent-green);
+    color: var(--color-primary);
+    padding: 15px 38px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(74, 222, 128, 0.3);
+}
+
+.gs-btn-primary:hover {
+    background: var(--color-accent-green-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(74, 222, 128, 0.4);
+}
+
+.gs-btn-secondary {
+    background: transparent;
+    color: var(--color-bg-primary);
+    padding: 13px 38px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gs-btn-secondary:hover {
+    background: var(--overlay-white-light);
+    border-color: var(--overlay-white-gradient);
+    transform: translateY(-2px);
+}
+
+/* Stats Bar */
+.gs-stats-bar {
+    background: var(--color-bg-primary);
+    border-bottom: 3px solid var(--color-accent-green);
+    padding: 50px 20px;
+}
+
+.gs-stats-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+    text-align: center;
+}
+
+.gs-stat h3 {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.gs-stat p {
+    font-size: 14px;
+    color: var(--color-text-lighter);
+    font-weight: 400;
+}
+
+/* Container */
+.gs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Symptoms Section */
+.gs-symptoms {
+    padding: 90px 20px;
+    background: var(--color-bg-gray);
+}
+
+.gs-symptoms-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: var(--color-bg-primary);
+    padding: 55px 70px;
+    border-left: 5px solid var(--color-primary);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    border-radius: 2px;
+}
+
+.gs-section-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 35px;
+    letter-spacing: -0.3px;
+}
+
+.gs-symptoms-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.gs-symptoms-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 16px 0;
+    font-size: 16px;
+    color: var(--color-text-medium);
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.gs-check-icon {
+    width: 24px;
+    height: 24px;
+    background: var(--color-primary);
+    color: var(--color-bg-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.gs-reassurance {
+    color: var(--color-primary);
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+/* Info Box */
+.gs-info-box {
+    padding: 0 0 70px;
+    background: var(--color-bg-gray);
+}
+
+.gs-info-content {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 40px 120px;
+    background: var(--color-bg-green-tint);
+    border-radius: 0;
+    border-left: 5px solid var(--color-primary);
+}
+
+.gs-info-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-primary);
+    margin: 0 auto;
+    max-width: 1400px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.gs-info-content strong {
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Understanding Section */
+.gs-understanding {
+    padding: 90px 20px;
+    background: var(--color-bg-primary);
+}
+
+.gs-section-label {
+    color: var(--color-accent-green);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 18px;
+}
+
+.gs-section-heading {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 28px;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.gs-section-description {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text-light);
+    max-width: 950px;
+    font-weight: 400;
+}
+
+/* Common Signs */
+.gs-common-signs {
+    padding: 90px 20px;
+    background: var(--color-bg-gray-light);
+}
+
+.gs-signs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.gs-sign-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    transition: none;
+}
+
+.gs-sign-card:hover {
+    box-shadow: none;
+    transform: none;
+}
+
+.gs-sign-icon {
+    color: var(--color-accent-green);
+    font-size: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.gs-sign-card p {
+    font-size: 15px;
+    color: var(--color-text-medium);
+    line-height: 1.7;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Treatment Approach */
+.gs-treatment {
+    padding: 90px 20px;
+    background: var(--color-bg-primary);
+}
+
+.gs-treatment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.gs-treatment-card {
+    padding: 32px 35px;
+    background: var(--color-bg-gray-light);
+    border: 1px solid var(--color-bg-neutral);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.gs-treatment-card:hover {
+    border-color: var(--color-accent-green);
+    box-shadow: 0 6px 16px rgba(74, 222, 128, 0.18);
+    transform: translateY(-2px);
+}
+
+.gs-treatment-card p {
+    font-size: 15px;
+    color: var(--color-text-dark);
+    line-height: 1.7;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Why Trust */
+.gs-why-trust {
+    padding: 90px 20px;
+    background: var(--color-bg-green-light);
+}
+
+.gs-trust-list {
+    max-width: 950px;
+    margin: 45px auto 0;
+}
+
+.gs-trust-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--color-bg-green-border);
+}
+
+.gs-trust-item:last-child {
+    border-bottom: none;
+}
+
+.gs-trust-icon {
+    color: var(--color-accent-green);
+    font-weight: 700;
+    font-size: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.gs-trust-item p {
+    font-size: 16px;
+    color: var(--color-text-dark);
+    line-height: 1.7;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Recovery Journey */
+.gs-recovery {
+    padding: 90px 20px;
+    background: var(--color-bg-primary);
+}
+
+.gs-recovery-steps {
+    max-width: 850px;
+    margin: 45px auto 0;
+}
+
+.gs-recovery-step {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 45px;
+}
+
+.gs-step-number {
+    width: 54px;
+    height: 54px;
+    background: var(--color-primary);
+    color: var(--color-bg-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.gs-step-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 12px;
+    letter-spacing: -0.2px;
+}
+
+.gs-step-content p {
+    font-size: 15px;
+    color: var(--color-text-lighter);
+    line-height: 1.7;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Testimonials */
+.gs-testimonials {
+    padding: 60px 20px;
+    background: var(--color-primary);
+    color: var(--color-bg-primary);
+}
+
+.gs-testimonials-heading {
+    font-size: 38px;
+    font-weight: 700;
+    text-align: left;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gs-testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gs-testimonial-card {
+    background: transparent;
+    padding: 35px;
+    border-radius: 12px;
+    backdrop-filter: none;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.gs-testimonial-text {
+    font-size: 16px;
+    line-height: 1.75;
+    font-style: italic;
+    margin-bottom: 20px;
+    font-weight: 400;
+    opacity: 0.95;
+}
+
+.gs-testimonial-author {
+    font-size: 14px;
+    opacity: 0.85;
+    font-weight: 400;
+}
+
+/* Final Stats */
+.gs-final-stats {
+    background: linear-gradient(to right, var(--color-accent-green), var(--color-accent-green-darker));
+    padding: 60px 20px;
+}
+
+.gs-final-stats-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.gs-final-stat h3 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--color-bg-primary);
+    margin-bottom: 8px;
+}
+
+.gs-final-stat p {
+    font-size: 16px;
+    color: var(--color-bg-primary);
+    opacity: 0.95;
+}
+
+/* Final Stats */
+.gs-final-stats {
+    background: var(--color-accent-green-darkest);
+    padding: 30px 20px;
+}
+
+.gs-final-stats-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.gs-final-stat h3 {
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--color-bg-primary);
+    margin-bottom: 3px;
+    letter-spacing: -0.5px;
+}
+
+.gs-final-stat p {
+    font-size: 16px;
+    color: var(--color-bg-primary);
+    opacity: 0.85;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* CTA Section */
+.gs-cta {
+    padding: 60px 20px;
+    background: var(--color-bg-neutral);
+    text-align: center;
+}
+
+.gs-cta-text {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--color-text-light);
+    margin-bottom: 35px;
+    font-weight: 400;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gs-cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gs-cta .gs-btn-primary {
+    background: var(--color-primary);
+    color: #34d399;
+    padding: 15px 38px;
+    border: none;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(26, 95, 90, 0.3);
+}
+
+.gs-cta .gs-btn-primary:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(26, 95, 90, 0.4);
+}
+
+.gs-cta .gs-btn-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    padding: 13px 38px;
+    border: 2px solid var(--color-primary);
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gs-cta .gs-btn-secondary:hover {
+    background: var(--overlay-primary-light);
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .gs-hero {
+        padding: 80px 20px 60px;
+    }
+
+    .gs-hero-title {
+        font-size: 32px;
+    }
+
+    .gs-hero-subtitle {
+        font-size: 16px;
+    }
+
+    .gs-hero-stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .gs-hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .gs-btn-primary,
+    .gs-btn-secondary {
+        width: 100%;
+    }
+
+    .gs-stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .gs-symptoms-content {
+        padding: 30px 20px;
+    }
+
+    .gs-section-heading {
+        font-size: 28px;
+    }
+
+    .gs-signs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gs-treatment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gs-testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gs-final-stats-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .gs-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .gs-hero-title {
+        font-size: 26px;
+    }
+
+    .gs-stat h3 {
+        font-size: 28px;
+    }
+
+    .gs-section-heading {
+        font-size: 24px;
+    }
+
+    .gs-testimonials-heading {
+        font-size: 28px;
+    }
+
+    .gs-final-stat h3 {
+        font-size: 32px;
+    }
+}

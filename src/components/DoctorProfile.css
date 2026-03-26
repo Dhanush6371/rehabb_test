@@ -1,0 +1,465 @@
+.doctor-profile-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--color-bg-teal-light) 0%, var(--color-bg-teal-lighter) 100%);
+    padding: 40px 20px;
+    position: relative;
+}
+
+.back-btn {
+    background: var(--color-bg-primary);
+    border: 2px solid var(--color-border-light);
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px var(--shadow-black-sm);
+}
+
+.back-btn:hover {
+    background: var(--color-primary);
+    color: var(--color-bg-primary);
+    border-color: var(--color-primary);
+    transform: translateX(-4px);
+}
+
+.doctor-profile-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Hero Section */
+.doctor-hero {
+    background: var(--color-bg-primary);
+    border-radius: 32px;
+    padding: 60px;
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 60px;
+    box-shadow: 0 12px 40px var(--shadow-primary);
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.doctor-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+}
+
+.doctor-hero-image {
+    position: relative;
+}
+
+.doctor-hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: #34d399;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px var(--shadow-primary-lg);
+}
+
+.doctor-hero-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.doctor-name {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+}
+
+.doctor-role {
+    font-size: 22px;
+    color: var(--color-primary);
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.doctor-education {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+    margin: 0 0 32px 0;
+}
+
+.doctor-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: var(--color-text-primary);
+}
+
+.meta-icon {
+    font-size: 20px;
+}
+
+.appointment-btn {
+    padding: 16px 36px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: #34d399;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 20px var(--shadow-primary-lg);
+    align-self: flex-start;
+}
+
+.appointment-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px var(--shadow-primary-xl);
+}
+
+.appointment-btn .btn-arrow {
+    transition: transform 0.3s ease;
+    font-size: 20px;
+}
+
+.appointment-btn:hover .btn-arrow {
+    transform: translateX(4px);
+}
+
+/* Sections */
+.doctor-section {
+    background: var(--color-bg-primary);
+    border-radius: 24px;
+    padding: 48px;
+    margin-bottom: 32px;
+    box-shadow: 0 8px 24px var(--shadow-black-sm);
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin: 0 0 24px 0;
+    position: relative;
+    padding-bottom: 16px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    border-radius: 2px;
+}
+
+.doctor-about {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+    margin: 0;
+}
+
+/* Expertise Grid */
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.expertise-card {
+    background: linear-gradient(135deg, var(--color-bg-teal-light) 0%, var(--color-bg-teal-lighter) 100%);
+    padding: 20px 24px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    transition: all 0.3s ease;
+    border: 1px solid var(--overlay-primary-border);
+}
+
+.expertise-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px var(--shadow-primary-md);
+}
+
+.expertise-icon {
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: var(--color-bg-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* Achievements */
+.achievements-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.achievement-item {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border-light);
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.achievement-item:last-child {
+    border-bottom: none;
+}
+
+.achievement-bullet {
+    color: var(--color-primary);
+    font-size: 20px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+/* CTA Section */
+.doctor-cta {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    border-radius: 24px;
+    padding: 60px;
+    text-align: center;
+    color: var(--color-bg-primary);
+    box-shadow: 0 12px 40px var(--shadow-primary-lg);
+}
+
+.doctor-cta h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+}
+
+.doctor-cta p {
+    font-size: 18px;
+    margin: 0 0 32px 0;
+    opacity: 0.95;
+}
+
+.cta-btn {
+    padding: 16px 40px;
+    background: var(--color-bg-primary);
+    color: var(--color-primary);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 20px var(--shadow-black-md);
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px var(--shadow-black-md);
+}
+
+.cta-btn .btn-arrow {
+    transition: transform 0.3s ease;
+    font-size: 20px;
+}
+
+.cta-btn:hover .btn-arrow {
+    transform: translateX(4px);
+}
+
+/* Not Found */
+.doctor-not-found {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+.doctor-not-found h2 {
+    font-size: 32px;
+    color: var(--color-text-primary);
+}
+
+.doctor-not-found button {
+    padding: 14px 32px;
+    background: var(--color-primary);
+    color: #34d399;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.doctor-not-found button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px var(--shadow-primary-lg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .doctor-hero {
+        grid-template-columns: 1fr;
+        padding: 40px;
+        gap: 40px;
+    }
+
+    .doctor-hero-image img {
+        height: 400px;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    .doctor-name {
+        font-size: 40px;
+    }
+
+    .doctor-section {
+        padding: 36px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .doctor-profile-page {
+        padding: 20px 16px;
+    }
+
+    .doctor-profile-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .doctor-profile-page img {
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+    }
+
+    .doctor-profile-page .lazy-section {
+        touch-action: pan-y;
+    }
+
+    .doctor-hero,
+    .doctor-section,
+    .doctor-cta {
+        touch-action: pan-y;
+    }
+
+    .doctor-hero {
+        padding: 24px;
+        gap: 24px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .doctor-hero-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .doctor-hero-image img {
+        height: 320px;
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    .doctor-name {
+        font-size: 32px;
+    }
+
+    .doctor-role {
+        font-size: 18px;
+    }
+
+    .doctor-section {
+        padding: 24px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .expertise-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .expertise-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .doctor-cta {
+        padding: 40px 24px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .doctor-cta h2 {
+        font-size: 28px;
+    }
+}
